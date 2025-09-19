@@ -1,0 +1,6 @@
+C:\Users\Choox\source\repos\Task_1\obj\Debug\net8.0\Task_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Choox\source\repos\Task_1\obj\Debug\net8.0\Task_1.AssemblyInfoInputs.cache
+C:\Users\Choox\source\repos\Task_1\obj\Debug\net8.0\Task_1.AssemblyInfo.cs
+C:\Users\Choox\source\repos\Task_1\obj\Debug\net8.0\Task_1.csproj.CoreCompileInputs.cache
+C:\Users\Choox\source\repos\Task_1\obj\Debug\net8.0\Task_1.dll
+C:\Users\Choox\source\repos\Task_1\obj\Debug\net8.0\Task_1.pdb

@@ -1,0 +1,14 @@
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\bin\Debug\net8.0\Loops & Logic.exe
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\bin\Debug\net8.0\Loops & Logic.deps.json
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\bin\Debug\net8.0\Loops & Logic.runtimeconfig.json
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\bin\Debug\net8.0\Loops & Logic.dll
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\bin\Debug\net8.0\Loops & Logic.pdb
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\Loops & Logic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\Loops & Logic.AssemblyInfoInputs.cache
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\Loops & Logic.AssemblyInfo.cs
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\Loops & Logic.csproj.CoreCompileInputs.cache
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\Loops & Logic.dll
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\refint\Loops & Logic.dll
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\Loops & Logic.pdb
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\Loops & Logic.genruntimeconfig.cache
+C:\Users\Choox\source\repos\Loops & Logic\Loops & Logic\obj\Debug\net8.0\ref\Loops & Logic.dll

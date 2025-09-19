@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "XZI+Yr1NldeRUJgkn8Qx6XLnHpoCzNH3oR7BwetiLGJIbtwPusg54m3AOTvHN6FVZEmZkK5h39vGCFCfUP7pYA==",
+  "success": true,
+  "projectFilePath": "/home/choox123/Documents/source/repos/Web_App/src/src.csproj",
+  "expectedPackageFiles": [
+    "/home/choox123/.nuget/packages/microsoft.netcore.app.ref/6.0.8/microsoft.netcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/choox123/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.8/microsoft.aspnetcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/choox123/.nuget/packages/microsoft.netcore.app.host.linux-x64/6.0.8/microsoft.netcore.app.host.linux-x64.6.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
